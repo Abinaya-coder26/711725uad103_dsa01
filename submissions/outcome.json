@@ -138,7 +138,7 @@
     {
       "module_id": "m4-binary-search",
       "title": "Binary search",
-      "best_percent": 85,
+      "best_percent": 100,
       "needed_percent": 60,
       "passed": true
     },
